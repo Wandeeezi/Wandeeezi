@@ -1,5 +1,5 @@
 
-# Hi, I'm Wanda Khathide 👋
+# Hi, I'm Vusumuzi Wanda Khathide 👋
 
 ### Analytics Engineer | Computer Science Graduate | Technology Enthusiast
 
